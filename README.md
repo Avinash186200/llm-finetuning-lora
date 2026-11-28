@@ -6,6 +6,11 @@
 
 I fine-tune a 135M-parameter open model with LoRA to turn short financial news sentences into strict JSON, and I compare it honestly against zero-shot and few-shot prompting. Everything runs on a laptop CPU in about two hours end to end.
 
+## Watch
+
+- Video walkthrough: [LoRA, QLoRA, Distillation and Quantization Explained Simply](https://youtu.be/3OL3E2qJqpE)
+- Video walkthrough: [RAG vs Fine-Tuning vs Prompting: Which One Do You Need?](https://youtu.be/IUBCmC0y59g)
+
 ## What problem this solves
 
 A common question on a real project is: "Should we fine-tune, or is a better prompt enough?" People answer it from opinion. I wanted an answer from numbers, on a task small enough to rerun, with every step visible.
